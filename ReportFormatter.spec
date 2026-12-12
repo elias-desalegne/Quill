@@ -1,7 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 from PyInstaller.utils.hooks import collect_all
 
-datas = [('folio.ico', '.')]
+datas = [('quill.ico', '.')]
 binaries = [('C:/Users/elias/AppData/Roaming/Python/Python314/site-packages/pypandoc/files/pandoc.exe', '.')]
 hiddenimports = []
 tmp_ret = collect_all('PyQt6')
@@ -35,8 +35,8 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='Folio',
-    icon='folio.ico',
+    name='Quill',
+    icon='quill.ico',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

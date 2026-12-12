@@ -2113,9 +2113,9 @@ class AppleReportFormatterApp(QMainWindow):
         self.generated_path = None
         self.current_cover_image = None
 
-        self.setWindowTitle("Folio")
+        self.setWindowTitle("Quill")
         icon_base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
-        icon_path = os.path.join(icon_base, "folio.ico")
+        icon_path = os.path.join(icon_base, "quill.ico")
         if os.path.exists(icon_path):
             self.setWindowIcon(QIcon(icon_path))
         self.resize(1020, 780)
@@ -2162,7 +2162,7 @@ class AppleReportFormatterApp(QMainWindow):
         title_box = QHBoxLayout()
         title_box.setSpacing(8)
 
-        self.app_title = QLabel("Folio")
+        self.app_title = QLabel("Quill")
         self.app_title.setObjectName("AppTitle")
         title_box.addWidget(self.app_title)
 
